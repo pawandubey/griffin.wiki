@@ -15,7 +15,7 @@ The permalinks for the content are generated as per the following steps:
 1. If the `slug` is specified in the post, the permalink = site base URL + slug
 2. Else permalink = Site base URL + `title` in lowercase, seprated by `-` between words
 
-The properties are specified as per the [TOML](http://github.com/toml-lang/toml) specification, as in the [Configuration|Configuration] file.
+The properties are specified as per the [TOML](http://github.com/toml-lang/toml) specification, as in the [[Configuration|Configuration]] file.
 The content type is specified by with the `layout` property.
 
 Each file consists of two sections. The `header` section and the `content` section. The header section consists of the above mentioned properties with the layout to specify whether it is a page or a post.
