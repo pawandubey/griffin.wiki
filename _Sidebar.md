@@ -1,4 +1,5 @@
 * [[Home|Home]]
+* [[Features|Features]]
 * [[Basic Usage|BasicUsage]]
 * [[Writing|Writing]]
 * [[Configuration|Configuration]]
