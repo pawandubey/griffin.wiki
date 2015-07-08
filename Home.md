@@ -6,3 +6,4 @@ Welcome to the griffin wiki! Select the relevant link to get started.
 * [[Configuration|Configuration]]
 * [[Theming|Theming]]
 * [[Contributing|Contributing]]
+* [[Credits|Credits]]
